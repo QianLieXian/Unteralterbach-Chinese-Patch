@@ -2,7 +2,7 @@
 
 适用于 Windows 版 2.5D 和指定的安卓版 2.5。包含简体中文对白、剧情选项、主要界面、逐字字幕和德语论坛梗译注。这是玩家制作的汉化补丁，需要自备对应版本的游戏。
 
-[下载正式发布版](../../releases/latest)
+[下载正式发布版](https://github.com/QianLieXian/Unteralterbach-Chinese-Patch/releases/latest)
 
 ## Windows 版
 
